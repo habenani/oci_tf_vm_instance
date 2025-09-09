@@ -3,7 +3,7 @@ provider "oci" {
   region           = var.region
   tenancy_ocid     = var.tenancy_ocid
   user_ocid        = var.user_ocid
-  private_key_path = var.private_key_path
+  private_key      = var.private_key
 }
 
 data "oci_identity_availability_domain" "ad" {
