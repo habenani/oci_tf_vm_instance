@@ -21,6 +21,7 @@ variable "fingerprint" {
 variable "region" {
   type        = string
   description = "An OCI region. See https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm#top"
+  default     = "uk-london-1"
 }
 
 variable "compartment_ocid" {
