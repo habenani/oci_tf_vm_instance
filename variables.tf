@@ -8,7 +8,7 @@ variable "user_ocid" {
   description = "OCID of the user calling the API. To get the value, see https://docs.oracle.com/en-us/iaas/Content/API/Concepts/apisigningkey.htm#five"
 }
 
-variable "private_key_path" {
+variable "private_key" {
   type        = string
   description = "The path (including filename) of the private key stored on your computer. Required if private_key is not defined. For details on how to create and configure keys see https://docs.oracle.com/en-us/iaas/Content/API/Concepts/apisigningkey.htm#two and https://docs.oracle.com/en-us/iaas/Content/API/Concepts/apisigningkey.htm#three"
 }
